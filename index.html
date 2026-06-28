@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Cassandra 🌸</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Floating hearts background -->
+  <div id="hearts-container" aria-hidden="true"></div>
+  <!-- Confetti container (final screen) -->
+  <div id="confetti-container" aria-hidden="true"></div>
+
+  <!-- ===================== PANTALLA 0 — Pregunta de apertura ===================== -->
+  <section class="screen active" id="screen-0">
+    <div class="card">
+      <div class="emoji-top">🌸</div>
+      <h1 class="reveal-text">¿Te gustó la salida de hoy, Cassandra?</h1>
+      <p class="sub reveal-text delay-1">🥹✨</p>
+      <div class="btn-group">
+        <button class="btn btn-yes" onclick="handleOpen('yes')">💖 Sí</button>
+        <button class="btn btn-no"  onclick="handleOpen('no')">🥺 No</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA 0b — Si dice "No" ===================== -->
+  <section class="screen" id="screen-0b">
+    <div class="card">
+      <div class="emoji-top">🥺</div>
+      <h2 class="reveal-text">¿Segura…?</h2>
+      <p class="body-text reveal-text delay-1">Yo sí disfruté muchísimo cada momento contigo…</p>
+      <p class="body-text reveal-text delay-2">Quizás la próxima salida te guste más. 🌸</p>
+      <button class="btn btn-yes mt-lg" onclick="goTo('screen-1')">💕 Está bien, continuar</button>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA 0c — Si dice "Sí" ===================== -->
+  <section class="screen" id="screen-0c">
+    <div class="card">
+      <div class="emoji-top">❤️</div>
+      <h2 class="reveal-text">Me hiciste muy feliz hoy…</h2>
+      <p class="body-text reveal-text delay-1">Gracias por regalarme tu tiempo…</p>
+      <p class="body-text reveal-text delay-2">Espero que podamos crear muchísimos recuerdos más juntos. ❤️</p>
+      <button class="btn btn-yes mt-lg" onclick="goTo('screen-1')">Una cosa más… 🥹✨</button>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA 1 ===================== -->
+  <section class="screen" id="screen-1">
+    <div class="card">
+      <div class="emoji-top">✨</div>
+      <p class="body-text reveal-text">Desde la primera vez que te miré…</p>
+      <p class="body-text reveal-text delay-1">Sentí una chispa muy cálida.</p>
+      <p class="body-text reveal-text delay-2">✨❤️</p>
+      <button class="btn btn-yes mt-lg" onclick="goTo('screen-2')">Continuar 💝</button>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA 2 ===================== -->
+  <section class="screen" id="screen-2">
+    <div class="card">
+      <div class="emoji-top">🥹</div>
+      <p class="body-text reveal-text">Recuerdo nuestra primera salida…</p>
+      <p class="body-text reveal-text delay-1">Fue la mejor salida que pude tener…</p>
+      <p class="body-text reveal-text delay-2">Fue un recuerdo que jamás olvidaré. 🥹❤️</p>
+      <button class="btn btn-yes mt-lg" onclick="goTo('screen-3')">Continuar ✨</button>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA 3 — Cosas bonitas ===================== -->
+  <section class="screen" id="screen-3">
+    <div class="card wide">
+      <div class="emoji-top">💕</div>
+      <h2 class="reveal-text">Las cosas que me encantan de ti…</h2>
+      <ul class="love-list">
+        <li class="love-item reveal-text delay-1">✨ Tu sonrisa ilumina todo lo que está a tu alrededor</li>
+        <li class="love-item reveal-text delay-2">🌸 La forma en que me escuchas con tanto cariño</li>
+        <li class="love-item reveal-text delay-3">💫 Tu energía única que me hace sentir en paz</li>
+        <li class="love-item reveal-text delay-4">🥹 Cada pequeño detalle que haces sin darte cuenta</li>
+        <li class="love-item reveal-text delay-5">❤️ Lo especial que eres, aunque quizás no lo notes</li>
+      </ul>
+      <button class="btn btn-yes mt-lg" onclick="goTo('screen-4')">Hay más… 💌</button>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA 4 — La carta ===================== -->
+  <section class="screen" id="screen-4">
+    <div class="card wide carta">
+      <div class="carta-header">
+        <span class="carta-deco">🌹</span>
+        <h2>Para Cassandra</h2>
+        <span class="carta-deco">🌹</span>
+      </div>
+      <div class="carta-body reveal-text">
+        <p>Cassandra,</p>
+        <p>No sé exactamente cómo empezar esta carta, porque hay tantas cosas que quisiera decirte y siento que las palabras nunca serán suficientes para expresar todo lo que guardo.</p>
+        <p>Desde que apareciste en mi vida, hay algo que cambió en mí. Algo que no sabía que me faltaba hasta que llegaste. Esa chispa que siento cuando estamos juntos, esa paz que me das con solo estar cerca, no la había sentido antes.</p>
+        <p>Me gusta todo de ti. La forma en que hablas, en que ríes, en que ves las cosas. Me gustas cuando estás seria y cuando te emocionas. Me gustas tal y como eres, sin que tengas que cambiar nada.</p>
+        <p>He pensado mucho en cómo decirte esto, y decidí que prefería ser honesto, aunque dé un poco de miedo.</p>
+        <p>Porque al final… prefiero que lo sepas.</p>
+        <p class="firma">Con todo mi cariño,<br/>Tu gatito marciano 👽🌹</p>
+      </div>
+      <button class="btn btn-yes mt-lg" onclick="goTo('screen-final')">La pregunta… 🥹</button>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA FINAL ===================== -->
+  <section class="screen screen-final" id="screen-final">
+    <div class="stars-bg" aria-hidden="true" id="stars-bg"></div>
+    <div class="card glow-card">
+      <div class="emoji-top big-emoji">🥹❤️</div>
+      <h1 class="final-question reveal-text">Cassandra…</h1>
+      <p class="final-sub reveal-text delay-1">¿Quieres ser mi novia y estar con este gatito marciano e ingeniero?</p>
+      <p class="final-emoji reveal-text delay-2">👽😼❤️</p>
+      <div class="btn-group mt-lg">
+        <button class="btn btn-yes btn-glow" onclick="handleFinalYes()">💖 Sí quiero</button>
+        <button class="btn btn-maybe" onclick="handleFinalMaybe()">🥹 Necesito pensarlo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA SÍ FINAL ===================== -->
+  <section class="screen screen-explosion" id="screen-yes-final">
+    <div class="card explosion-card">
+      <div class="big-hearts-rain" aria-hidden="true" id="big-hearts-rain"></div>
+      <div class="emoji-top mega-emoji">😭❤️</div>
+      <h1 class="reveal-text explosion-title">¡¡AAAHHHH!!</h1>
+      <p class="body-text reveal-text delay-1">Acabas de hacer al gatito marciano</p>
+      <p class="body-text reveal-text delay-1"><strong>el más feliz del universo.</strong> 👽❤️</p>
+      <p class="body-text reveal-text delay-2">Gracias por regalarme tu corazón.</p>
+      <p class="body-text reveal-text delay-3">Prometo cuidarlo muchísimo.</p>
+      <p class="final-love reveal-text delay-4">Te quiero con todo mi corazón, Cassandra. 🌹✨</p>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA MAYBE ===================== -->
+  <section class="screen" id="screen-maybe">
+    <div class="card">
+      <div class="emoji-top">🥹❤️</div>
+      <h2 class="reveal-text">Gracias por leer todo esto.</h2>
+      <p class="body-text reveal-text delay-1">No importa cuál sea tu respuesta,</p>
+      <p class="body-text reveal-text delay-1">quería que supieras todo lo que significas para mí.</p>
+      <p class="body-text reveal-text delay-2">Tómate el tiempo que necesites.</p>
+      <p class="body-text reveal-text delay-3">Yo seguiré apreciando cada momento que compartimos. 🌸</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
